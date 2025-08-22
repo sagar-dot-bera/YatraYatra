@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="signUpViewModel"
+            type="com.example.yatrayatra.SignUpViewModel" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        tools:context=".SignUpFragment">
+
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/places_app_bar_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/sign_up_tool_bar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:navigationIcon="@drawable/ic_arrow_back" />
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/places_app_bar_layout"
+            android:indeterminate="true"
+            android:visibility="invisible"
+            android:id="@+id/linear_progress_bar"/>
+
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/sing_up_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:letterSpacing="0.03"
+            android:text="@string/sign_up_yatra_yatra"
+            android:textAppearance="?attr/textAppearanceHeadline4"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="20sp"
+            app:layout_constraintStart_toStartOf="@id/sing_up_email_address_input_edit_text_layout"
+            app:layout_constraintTop_toBottomOf="@id/places_app_bar_layout" />
+
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/sing_up_email_address_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/input_box_border_color"
+            app:boxStrokeWidth="1dp"
+            app:hintEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/sing_up_text">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/sing_up_email_address_input_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/enter_email_address"
+                android:text="@={signUpViewModel.user.userEmail}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/sing_up_password_text_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/input_box_border_color"
+            app:boxStrokeWidth="1dp"
+            app:endIconMode="password_toggle"
+            app:hintEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/last_name_text_input_edit_text_layout">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/sing_up_password_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/enter_password"
+                android:text="@={signUpViewModel._password}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/fists_name_text_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/input_box_border_color"
+            app:boxStrokeWidth="1dp"
+            app:hintEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/sing_up_email_address_input_edit_text_layout">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/first_name_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/first_name"
+                android:text="@={signUpViewModel.user.firstName}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/last_name_text_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/input_box_border_color"
+            app:boxStrokeWidth="1dp"
+            app:hintEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/fists_name_text_input_edit_text_layout">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/last_name_input_edit_text_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/last_name"
+                android:text="@={signUpViewModel.user.lastName}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/is_password_has_one_upper"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/md_theme_error"
+            android:text="@string/contain_1_upper"
+            android:textColor="@color/md_theme_error"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_wrong"
+            app:layout_constraintStart_toStartOf="@id/last_name_text_input_edit_text_layout"
+            app:layout_constraintTop_toBottomOf="@id/sing_up_password_text_input_edit_text_layout" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/is_password_has_one_lower"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/md_theme_error"
+            android:text="@string/contain_one_lower"
+            android:textColor="@color/md_theme_error"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_wrong"
+            app:layout_constraintStart_toStartOf="@id/last_name_text_input_edit_text_layout"
+            app:layout_constraintTop_toBottomOf="@id/is_password_has_one_upper" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/has_digit_characters"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/md_theme_error"
+            android:text="@string/contains_at_least_1_digit"
+            android:textColor="@color/md_theme_error"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_wrong"
+            app:layout_constraintStart_toStartOf="@id/last_name_text_input_edit_text_layout"
+            app:layout_constraintTop_toBottomOf="@id/is_password_has_one_lower" />
+
+
+        <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+            android:id="@+id/new_user_sing_up_button"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="350dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.05"
+            android:text="@string/sign_up"
+            android:textAllCaps="false"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/has_digit_characters"
+            app:strokeColor="?android:attr/textColorPrimary" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

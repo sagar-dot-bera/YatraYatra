@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/explore_nav_graph"
+        android:icon="@drawable/ic_home"
+        android:enabled="true"
+        app:showAsAction="always"
+        android:title="@string/explore"
+        />
+
+    <item
+        android:id="@+id/flight_booking_nav_graph"
+        android:icon="@drawable/ic_airplane_ticket"
+        android:enabled="true"
+        app:showAsAction="always"
+        android:title="@string/book_flight" />
+
+    <item
+        android:id="@+id/account_nav_graph"
+        android:icon="@drawable/ic_account_circle"
+        android:title="@string/account"
+        android:enabled="true"
+        app:showAsAction="always"/>
+
+    <item
+        android:id="@+id/hotel_nav_graph"
+        android:icon="@drawable/ic_hotel"
+        android:enabled="true"
+        app:showAsAction="always"
+        android:title="@string/hotel" />
+</menu>

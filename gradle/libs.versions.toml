@@ -1,0 +1,83 @@
+[versions]
+agp = "8.4.0"
+kotlin = "1.9.0"
+coreKtx = "1.13.1"
+junit = "4.13.2"
+navigation = "2.7.7"
+junitVersion = "1.2.1"
+espressoCore = "3.6.1"
+appcompat = "1.7.0"
+material = "1.12.0"
+activity = "1.9.1"
+constraintlayout = "2.1.4"
+legacySupportV4 = "1.0.0"
+lifecycleLivedataKtx = "2.8.4"
+lifecycleViewmodelKtx = "2.8.4"
+fragmentKtx = "1.8.2"
+navigationFragmentKtx = "2.7.7"
+navigationUiKtx = "2.7.7"
+googleservices = "4.4.2"
+recyclerview = "1.3.2"
+firebasebom = "33.1.2"
+googleAuthService = "21.2.0"
+credentials = "1.2.2"
+googleid = "1.1.1"
+credentialplayserveice = "1.2.2"
+okhttp = "4.9.3"
+moshi = "1.12.0"
+safeargs = "2.7.3"
+glide = "4.12.0"
+lottieVersion = "3.4.0"
+roomKtx = "2.6.1"
+phonePay = "2.4.1"
+ticketView = "1.1.2"
+firebaseFirestoreKtx = "25.1.0"
+shimmer="0.5.0"
+firebaseCommonKtx = "21.0.0"
+
+[libraries]
+
+firebase-storage = { module = "com.google.firebase:firebase-storage" }
+lottie = {group = "com.airbnb.android", name = "lottie", version.ref = "lottieVersion"}
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+androidx-legacy-support-v4 = { group = "androidx.legacy", name = "legacy-support-v4", version.ref = "legacySupportV4" }
+androidx-lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycleLivedataKtx" }
+androidx-lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycleViewmodelKtx" }
+androidx-fragment-ktx = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragmentKtx" }
+androidx-navigation = {group = "androidx.navigation", name = "fragment-ktx", version.ref = "navigation"}
+androidx-navigation-fragment-ktx = { group = "androidx.navigation", name = "navigation-fragment-ktx", version.ref = "navigationFragmentKtx" }
+androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navigationUiKtx" }
+androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
+firebase-bom = {group = "com.google.firebase", name = "firebase-bom", version.ref = "firebasebom"}
+firebase-auth = {group = "com.google.firebase", name = "firebase-auth"}
+firebase-firebase = {group = "com.google.firebase", name = "firebase-firestore"}
+firebase-google-auth = {group = "com.google.android.gms", name = "play-services-auth", version.ref = "googleAuthService"}
+androidx-credentials-auth = {group = "androidx.credentials", name="credentials-play-services-auth", version.ref="credentialplayserveice"}
+#noinspection CredentialDependency
+androidx-credentials = {group = "androidx.credentials", name = "credentials", version.ref = "credentials"}
+googleid = { group = "com.google.android.libraries.identity.googleid", name = "googleid", version.ref = "googleid" }
+squareup-okhttp = {group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp"}
+squareup-logging-interceptor = {group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp"}
+squareup-moshi = {group = "com.squareup.moshi", name = "moshi", version.ref="moshi"}
+squareup-moshi-kotlin = {group = "com.squareup.moshi", name = "moshi-kotlin", version.ref="moshi"}
+glide = {group = "com.github.bumptech.glide", name = "glide", version.ref = "glide"}
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "roomKtx" }
+phonepay-pg = {group = "phonepe.intentsdk.android.release", name="IntentSDK", version.ref = "phonePay"}
+safe-args = {group = "androidx.navigation", name="navigation-safe-args-gradle-plugin", version.ref = "safeargs"}
+ticket-view = {group = "com.vipulasri", name = "ticketview", version.ref = "ticketView"}
+firebase-firestore-ktx = { group = "com.google.firebase", name = "firebase-firestore-ktx", version.ref = "firebaseFirestoreKtx" }
+shimmer = {group = "com.facebook.shimmer", name = "shimmer", version.ref="shimmer"}
+firebase-common-ktx = { group = "com.google.firebase", name = "firebase-common-ktx", version.ref = "firebaseCommonKtx" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+jetbrains-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+google-services = {id = "com.google.gms.google-services", version.ref = "googleservices"}
+

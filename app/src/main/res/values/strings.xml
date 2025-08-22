@@ -1,0 +1,275 @@
+<resources>
+    <string name="app_name">YatraYatra</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <string name="hotel_text">Hotels</string>
+    <string name="restaurant_text">Restaurants</string>
+    <string name="snap_up_these_special_hotel_noffers">Snap up these special hotel\noffers</string>
+    <string name="explore">explore</string>
+    <string name="plan_trip">plan trip</string>
+    <string name="book_flight">book flight</string>
+    <string name="account">account</string>
+    <string name="culinary_holiday_in_india">Culinary Holiday in India</string>
+    <string name="trip_to_arabia">Trip to Arabia</string>
+    <string name="from">From</string>
+    <string name="enter_origin">Enter origin</string>
+    <string name="flight_take_of_icon">flight take of icon</string>
+    <string name="to">To</string>
+    <string name="enter_destination">Enter Destination</string>
+    <string name="travel_date">%$s, %$d %$s</string>
+    <string name="search_flight">Search Flight</string>
+    <string name="account_text">Account</string>
+    <string name="bookings">Bookings</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="log_in_to_manage_your_booking_and_flight_tickets">Log in to manage your booking\nand flight tickets</string>
+    <string name="log_in">Log In</string>
+    <string name="log_in_to_get_the_best_nof_yatra_yatra">Log in to get the best\nof Yatra Yatra</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="continue_with_email">Continue with email</string>
+    <string name="welcome_back">Welcome back!</string>
+    <string name="email_address">Email Address</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="sign_up">Sign up</string>
+    <string name="sign_up_yatra_yatra">Sign up to Yatra Yatra</string>
+    <string name="enter_username">Enter username</string>
+    <string name="enter_email_address">Enter email address</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="adults">Adults</string>
+    <string name="_12_years_or_older">12 years or older</string>
+    <string name="_2_12_yrs">2 - 12 yrs</string>
+    <string name="children">Children</string>
+    <string name="infants">Infants</string>
+    <string name="_0_2_yrs">0 - 2 yrs</string>
+    <string name="traveller_class">Class</string>
+    <string name="economy">Economy</string>
+    <string name="premium_economy">Premium Economy</string>
+    <string name="business_class">Business</string>
+    <string name="traveller_count_and_class">1 Traveller : Economy</string>
+    <string name="done">Done</string>
+    <string name="search_for_a_places">Search for a places</string>
+    <string name="search">search</string>
+    <string name="rooms">Rooms</string>
+    <string name="minimum_1">minimum 1</string>
+    <string name="_1">1</string>
+    <string name="_0_12_yrs">0 - 12 yrs old\n</string>
+    <string name="selected_room_and_person_total">$%d Room:$%d Person</string>
+    <string name="text_continue">Continue</string>
+    <string name="invalid_user_name">Invalid user name"</string>
+    <string name="invalid_email">Enter a valid email</string>
+    <string name="invalid_password">Enter valid password</string>
+    <string name="password_must_contain_a_lower_case_letter">Must Contain a lower case letter</string>
+    <string name="password_must_contain_a_upper_case_letter">Must Contain a upper case latter</string>
+    <string name="password_must_contain_a_digit">Must Contain a digit</string>
+    <string name="email_verification">Email Verification</string>
+    <string name="verification_email_message">Verification Email is sent to your registered email address please verify yourself first</string>
+    <string name="sign_out_message">Are you sure you want to sign out</string>
+    <string name="password_reset">Enter the email address you \nused for sign up</string>
+    <string name="send_email">Send email</string>
+    <string name="email_field_can_not_be_empty">Email Field can not be empty</string>
+    <string name="origin_city_airport_code">Origin city/airport code</string>
+    <string name="token_url">https://test.api.amadeus.com/v1/security/oauth2/token</string>
+    <string name="city_search_api_url">https://test.api.amadeus.com/v1/reference-data/locations?subType=CITY&amp;keyword=%1$s</string>
+    <string name="city_and_country_name">%1$s,%2$s</string>
+    <string name="destination_city_airport">Destination city/airport</string>
+    <string name="airport_name">%1$s - %2$s</string>
+    <string name="confirm">Confirm</string>
+    <string name="check_in_1_piece_1pc_23kg">Check-in : 1 Piece (1pc = 23kg)</string>
+    <string name="_7_kg">Cabin 7 kg</string>
+    <string name="flight_search_api_endpoint_url">https://test.api.amadeus.com/v2/shopping/flight-offers?originLocationCode=%1$s&amp;destinationLocationCode=%2$s&amp;departureDate=%3$s&amp;adults=%4$s&amp;children=%5$s&amp;infants=%6$s&amp;travelClass=%7$s&amp;nonStop=false&amp;currencyCode=INR&amp;max=40</string>
+    <string name="contact_details">Contact Details</string>
+    <string name="add_prefix">Please enter valid prefix before number i.e +91 for india</string>
+    <string name="billing_address">Billing Address</string>
+    <string name="pincode">Pincode</string>
+    <string name="address">Address</string>
+    <string name="flight_data_string">%1$s : %2$s stop : %3$s : %4$s</string>
+    <string name="hotel_image">hotel image</string>
+    <string name="star_hotel">%1$s Star Hotel</string>
+    <string name="city_search_url">https://test.api.amadeus.com/v1/reference-data/locations/cities?countryCode=FR&amp;keyword=%1$s&amp;max=10</string>
+    <string name="hotel_search">https://test.api.amadeus.com/v1/reference-data/locations/hotels/by-city?cityCode=%1$s&amp;radius=5&amp;radiusUnit=KM&amp;hotelSource=ALL</string>
+    <string name="pixels_photo_search">"https://api.pexels.com/v1/search?query=%1$s&amp;per_page=20"</string>
+
+    <string name="hotel_rating_search">https://test.api.amadeus.com/v2/e-reputation/hotel-sentiments?hotelIds=%1$s</string>
+    <string name="total_amount_to_be_paid">Total amount To be Paid</string>
+    <string name="pay">Pay</string>
+    <string name="continue_text">continue</string>
+    <string name="total">%1$s Rs</string>
+    <string name="image_of_a_place">image of a place</string>
+    <string name="places_do_text">Places To see,ways to wander, and signature experience that this place has to offer</string>
+
+    <!-- India Cities -->
+    <string-array name="india_cities">
+        <item>Delhi</item>
+        <item>Mumbai</item>
+        <item>Jaipur</item>
+        <item>Bengaluru</item>
+        <item>Kolkata</item>
+        <item>Agra</item>
+        <item>Udaipur</item>
+    </string-array>
+
+    <string-array name="india_city_descriptions">
+        <item>Delhi, the bustling capital of India, is a vibrant blend of tradition and modernity. The city is steeped in history with its ancient monuments like the Red Fort and Qutub Minar, yet it pulses with contemporary life in its busy markets and metropolitan areas. A visit to Delhi offers a journey through India\'s rich cultural heritage, from the Mughal architecture of Old Delhi to the government buildings and embassies of New Delhi.</item>
+        <item>Mumbai, the financial capital of India, is a city of dreams, where Bollywood stars shine and fortunes are made. Known for its fast-paced lifestyle, Mumbai is home to iconic landmarks like the Gateway of India and Marine Drive. The city’s diverse culture, vibrant street food, and bustling markets make it a must-visit destination for anyone seeking to experience the dynamic energy of India’s largest city.</item>
+        <item>Jaipur, known as the Pink City, is the capital of Rajasthan and a treasure trove of Indian history and culture. The city is famous for its stunning palaces, forts, and vibrant markets. Amer Fort, City Palace, and Hawa Mahal are just a few of the architectural wonders that reflect the grandeur of Jaipur\'s royal past. Visitors can also experience the colorful Rajasthani culture through its festivals, handicrafts, and traditional cuisine.</item>
+        <item>Bengaluru, often referred to as India’s Silicon Valley, is a modern metropolis that blends cutting-edge technology with lush green parks and a pleasant climate. The city is a hub for India’s IT industry and boasts a cosmopolitan lifestyle with a thriving dining, shopping, and nightlife scene. However, Bengaluru also offers peaceful retreats like the Lalbagh Botanical Garden and Cubbon Park, where one can escape the urban hustle.</item>
+        <item>Kolkata, the cultural capital of India, is a city rich in heritage, art, and intellect. Known for its colonial architecture, art galleries, and literary festivals, Kolkata offers a deep dive into the intellectual and artistic soul of India. The city is also famous for its vibrant Durga Puja celebrations and the beautiful Victoria Memorial, a symbol of its colonial past. Kolkata’s streets are alive with the scent of delicious Bengali sweets and the sound of passionate debates.</item>
+        <item>Agra, home to the magnificent Taj Mahal, is a city that epitomizes love and architectural brilliance. Located on the banks of the Yamuna River, Agra is a UNESCO World Heritage site that also houses other Mughal masterpieces like the Agra Fort and Fatehpur Sikri. A visit to Agra offers a glimpse into the grandeur of the Mughal era and its enduring impact on Indian culture and architecture.</item>
+        <item>Udaipur, often called the Venice of the East, is a city of lakes and palaces that exudes romance and charm. The serene Lake Pichola, with the iconic Lake Palace floating on its waters, is a sight to behold. Udaipur’s rich history is reflected in its grand palaces like the City Palace and the Monsoon Palace, while the colorful bazaars and lively cultural performances add to the city’s allure.</item>
+        <item>Varanasi, one of the oldest living cities in the world, is the spiritual heart of India. Situated on the banks of the Ganges River, Varanasi is a city where life and death coexist in a sacred dance. The ghats, where pilgrims come to wash away their sins, and the evening Ganga Aarti, a spectacular ritual of light and sound, offer a profound spiritual experience. The city is also a center for learning, with its ancient temples and universities.</item>
+        <item>Goa, India’s premier beach destination, is synonymous with sun, sand, and sea. Known for its vibrant nightlife, Portuguese-influenced architecture, and laid-back lifestyle, Goa attracts both party-goers and those seeking tranquility. The palm-fringed beaches, spice plantations, and the historic churches of Old Goa offer a perfect blend of relaxation and exploration.</item>
+        <item>Chennai, the gateway to South India, is a city that balances tradition and modernity with grace. Known for its Dravidian-style temples, bustling markets, and a thriving arts scene, Chennai offers a deep dive into Tamil culture. Marina Beach, one of the longest urban beaches in the world, is a popular spot for locals and tourists alike. The city is also famous for its classical dance form, Bharatanatyam, and its delectable South Indian cuisine.</item>
+    </string-array>
+
+    <string-array name="india_must_see_places">
+        <item>Red Fort, Delhi</item>
+        <item>Gateway of India, Mumbai</item>
+        <item>Amer Fort, Jaipur</item>
+        <item>Lalbagh Botanical Garden, Bengaluru</item>
+        <item>Victoria Memorial, Kolkata</item>
+        <item>Taj Mahal, Agra</item>
+        <item>Lake Pichola, Udaipur</item>
+        <item>Ganga Aarti, Varanasi</item>
+        <item>Baga Beach, Goa</item>
+        <item>Marina Beach, Chennai</item>
+    </string-array>
+
+    <!-- Europe Cities -->
+    <string-array name="europe_cities">
+        <item>Paris</item>
+        <item>Rome</item>
+        <item>Barcelona</item>
+        <item>Amsterdam</item>
+        <item>Berlin</item>
+        <item>Prague</item>
+        <item>Vienna</item>
+    </string-array>
+
+    <string-array name="europe_city_descriptions">
+        <item>Paris, the City of Light, is a global center for art, fashion, and culture. Known for its world-famous landmarks such as the Eiffel Tower, Notre-Dame Cathedral, and the Louvre Museum, Paris offers an unparalleled experience for travelers. Stroll along the Seine River, enjoy a café au lait in a sidewalk café, or explore the charming neighborhoods like Montmartre. Paris is also a haven for food lovers, offering exquisite French cuisine from Michelin-starred restaurants to cozy bistros.</item>
+        <item>Rome, the Eternal City, is a living museum where ancient history and vibrant modern life coexist. The city’s landmarks, such as the Colosseum, Roman Forum, and the Vatican, offer a glimpse into the grandeur of ancient Rome. Visitors can explore the city’s rich history, art, and architecture while enjoying the lively Italian culture. Don’t miss the chance to indulge in authentic Roman cuisine, from pasta carbonara to gelato.</item>
+        <item>Barcelona, the capital of Catalonia, is known for its unique blend of modernist architecture, Mediterranean beaches, and vibrant cultural scene. The city’s most iconic landmark, the Sagrada Familia, is a masterpiece of Antoni Gaudí and a UNESCO World Heritage site. Barcelona’s lively streets, filled with tapas bars, boutiques, and art galleries, reflect its rich cultural heritage and contemporary spirit. Enjoy a stroll along La Rambla, visit the Gothic Quarter, or relax on the city’s sunny beaches.</item>
+        <item>Amsterdam, the capital of the Netherlands, is famous for its picturesque canals, historic houses, and rich artistic heritage. The city is home to world-renowned museums like the Van Gogh Museum and the Anne Frank House. Amsterdam’s laid-back atmosphere and bike-friendly streets make it a perfect destination for leisurely exploration. Enjoy a canal cruise, visit the colorful tulip fields in the spring, or explore the trendy neighborhoods filled with cafes and boutiques.</item>
+        <item>Berlin, Germany’s capital, is a city of contrasts where history meets modernity. From the remnants of the Berlin Wall to the grandeur of the Brandenburg Gate, Berlin’s landmarks tell the story of its turbulent past. Today, the city is known for its vibrant cultural scene, including art, music, and nightlife. Visitors can explore Berlin’s diverse neighborhoods, enjoy world-class museums, or relax in one of its many parks. The city’s multicultural vibe is reflected in its diverse culinary offerings.</item>
+        <item>Prague, the City of a Hundred Spires, is a fairy-tale destination known for its medieval architecture and charming old town. The city’s historic center, a UNESCO World Heritage site, is filled with cobblestone streets, gothic churches, and the iconic Charles Bridge. Prague Castle, overlooking the city, offers stunning views and a glimpse into the city’s royal history. Visitors can also enjoy traditional Czech cuisine, including hearty dishes and world-famous beer.</item>
+        <item>Vienna, the capital of Austria, is a city of imperial grandeur and cultural refinement. Known for its stunning palaces, classical music heritage, and coffee house culture, Vienna offers a rich and sophisticated experience. Explore the opulent Schönbrunn Palace, attend a concert in the city of Mozart and Beethoven, or enjoy a slice of Sachertorte in a historic café. Vienna’s museums, opera houses, and elegant boulevards reflect its status as a center of European art and</item>
+    </string-array>
+
+    <!-- Arabia Cities -->
+    <string-array name="arabia_cities">
+        <item>Dubai</item>
+        <item>Riyadh</item>
+        <item>Cairo</item>
+        <item>Marrakech</item>
+        <item>Doha</item>
+        <item>Abu Dhabi</item>
+        <item>Muscat</item>
+    </string-array>
+
+    <string-array name="arabia_city_descriptions">
+        <item>Dubai, a modern metropolis in the United Arab Emirates, is renowned for its stunning skyline, luxury shopping, and futuristic architecture. The Burj Khalifa, the world’s tallest building, offers breathtaking views of the city. Dubai is also known for its extravagant shopping malls, such as The Dubai Mall, and its lively entertainment scene. Visitors can explore man-made islands like Palm Jumeirah, enjoy a desert safari, or experience the cultural richness of the Dubai Museum and traditional souks.</item>
+        <item>Riyadh, the capital city of Saudi Arabia, is a blend of ancient heritage and modern progress. Known for its impressive skyline dominated by skyscrapers like the Kingdom Centre Tower, Riyadh also offers cultural landmarks such as the National Museum of Saudi Arabia and the historic Diriyah district. The city is a hub for business and culture, showcasing traditional Saudi architecture alongside contemporary developments. Riyadh’s vibrant markets and culinary scene provide a taste of its rich heritage.</item>
+        <item>Cairo, Egypt’s bustling capital, is a city where ancient history meets modern life. The iconic Pyramids of Giza and the Sphinx are among the most famous landmarks, offering a glimpse into Egypt’s glorious past. Cairo’s vibrant bazaars, such as Khan El Khalili, provide a unique shopping experience, while the Egyptian Museum houses an extensive collection of ancient artifacts. The city’s lively streets and rich culinary scene reflect its dynamic culture and history.</item>
+        <item>Marrakech, a historic city in Morocco, is known for its vibrant markets, stunning palaces, and rich cultural heritage. The Jemaa el-Fnaa square is the heart of the city, bustling with street performers, food stalls, and traditional crafts. Visitors can explore the beautiful Bahia Palace, wander through the intricate alleys of the Medina, or relax in the serene Majorelle Garden. Marrakech offers a captivating blend of history, culture, and traditional Moroccan charm.</item>
+        <item>Doha, the capital of Qatar, is a city of modern architecture and cultural heritage. The skyline is adorned with futuristic skyscrapers, while the Museum of Islamic Art showcases a vast collection of Islamic artifacts. The city’s Corniche offers stunning views of the bay and is a popular spot for relaxation. Visitors can explore the traditional Souq Waqif, enjoy luxury shopping at The Pearl-Qatar, or take a dhow cruise to experience Doha’s blend of tradition and modernity.</item>
+    </string-array>
+
+    <string-array name="arabia_must_see_places">
+        <item>Burj Khalifa, Dubai</item>
+        <item>Kingdom Centre Tower, Riyadh</item>
+        <item>Pyramids of Giza, Cairo</item>
+        <item>Jemaa el-Fnaa, Marrakech</item>
+        <item>Museum of Islamic Art, Doha</item>
+    </string-array>
+
+    <!-- Latin America Cities -->
+    <string-array name="latin_america_cities">
+        <item>Mexico City</item>
+        <item>Buenos Aires</item>
+        <item>Sao Paulo</item>
+        <item>Rio de Janeiro</item>
+        <item>Lima</item>
+        <item>Bogotá</item>
+        <item>Caracas</item>
+    </string-array>
+
+    <string-array name="latin_america_city_descriptions">
+        <item>Mexico City, the capital of Mexico, is a vibrant metropolis rich in history and culture. The city boasts an impressive array of landmarks including the ancient ruins of Teotihuacan, the historic Zócalo square, and the striking Chapultepec Castle. Mexico City is also known for its dynamic arts scene, world-class museums like the National Museum of Anthropology, and diverse culinary offerings from street food to fine dining.</item>
+        <item>Buenos Aires, Argentina’s capital, is a city known for its European charm and vibrant cultural life. From the historic neighborhoods of San Telmo and La Boca to the elegant avenues of Recoleta, Buenos Aires offers a rich blend of history, architecture, and modernity. The city is famous for its tango music and dance, its iconic Obelisk, and its world-renowned steak houses.</item>
+        <item>Sao Paulo, Brazil’s largest city, is a bustling metropolis known for its economic importance and cultural diversity. The city’s vibrant neighborhoods, such as Vila Madalena and Avenida Paulista, are hubs of cultural activity. Sao Paulo is also renowned for its culinary scene, with a wide range of restaurants offering Brazilian and international cuisine. The city’s numerous parks, like Ibirapuera Park, provide a green respite from the urban hustle.</item>
+        <item>Rio de Janeiro, famous for its stunning natural beauty and vibrant carnival culture, is a city with iconic landmarks like the Christ the Redeemer statue and Sugarloaf Mountain. Rio’s beautiful beaches, such as Copacabana and Ipanema, are popular spots for relaxation and recreation. The city’s lively samba music and colorful festivals reflect its energetic and festive spirit.</item>
+        <item>Lima, the capital of Peru, is a city of contrasts where ancient history and modernity coexist. The historic center of Lima, a UNESCO World Heritage site, is home to colonial architecture and important landmarks like the Plaza Mayor and the Monastery of San Francisco. Lima is also known for its thriving culinary scene, with a range of restaurants serving traditional Peruvian dishes and innovative cuisine.</item>
+        <item>Bogotá, Colombia’s capital, is a city set amidst the Andes Mountains, offering a blend of historic and contemporary experiences. The city’s historic district, La Candelaria, is known for its colonial buildings and vibrant street art. Bogotá also boasts a range of museums, including the Gold Museum and the Botero Museum, as well as lively markets and diverse dining options.</item>
+        <item>Caracas, the capital of Venezuela, is known for its dynamic culture and modern skyline. The city offers a range of attractions, including the impressive Simón Bolívar Theatre, the vibrant Plaza Bolívar, and the lush Avila National Park, which provides opportunities for hiking and enjoying panoramic views of the city.</item>
+        <item>Quito, Ecuador’s capital, is a city of historical significance and stunning landscapes. The city’s well-preserved colonial center is a UNESCO World Heritage site, featuring beautiful churches and plazas. Quito is also a gateway to exploring the nearby Andes Mountains and the equatorial line at the Mitad del Mundo monument.</item>
+        <item>Santiago, Chile’s capital, is a modern city surrounded by mountains, offering a mix of cultural, historical, and outdoor experiences. The city’s landmarks include the historic Plaza de Armas, the Cerro San Cristóbal hill, and the vibrant Lastarria neighborhood. Santiago is also a hub for exploring Chile’s wine country and natural attractions.</item>
+        <item>Havana, the capital of Cuba, is a city rich in history and vibrant culture. Known for its colonial architecture, classic American cars, and lively music scene, Havana offers a unique glimpse into Cuban life. Key attractions include the historic Old Havana district, the Malecón waterfront, and the iconic El Capitolio building.</item>
+    </string-array>
+
+    <string-array name="latin_america_must_see_places">
+        <item>Teotihuacan, Mexico City</item>
+        <item>Obelisk, Buenos Aires</item>
+        <item>Avenida Paulista, Sao Paulo</item>
+        <item>Christ the Redeemer, Rio de Janeiro</item>
+        <item>Plaza Mayor, Lima</item>
+        <item>Gold Museum, Bogotá</item>
+        <item>Avila National Park, Caracas</item>
+        <item>Mitad del Mundo, Quito</item>
+        <item>Cerro San Cristóbal, Santiago</item>
+        <item>Old Havana, Havana</item>
+    </string-array>
+
+    <string name="india_desc">Discover India: Immerse yourself in the vibrant unforgettable adventure.</string>
+    <string name="europe_desc">Explore Europe’s Enchanting Cities and Landscapes.</string>
+    <string name="arabia_desc"> Uncover the wonders of the Arabian Peninsula, where tradition and innovation come together.</string>
+    <string name="latin_desc">Latin America’s Vibrant Rhythms and Landscapes. </string>
+    <string name="india_sub_text">India’s rich cultural an unforgettable adventure.</string>
+    <string name="latin_sub_text">Latin America offers a colorful journey with culture, adventure.</string>
+    <string name="europe_sub_text"> Europe offers a rich mosaic of history, culture, and natural beauty.</string>
+    <string name="arabia_sub_text">Luxury and History Await in a Unique Adventure</string>
+    <string name="cancel">Cancel</string>
+    <string name="last_name">Last name</string>
+    <string name="first_name">First name</string>
+    <string name="hotel">find hotel\n</string>
+    <string name="at_least_10_characters">At least 10 characters</string>
+    <string name="contains_a_special_character">Contains a special character</string>
+    <string name="at_least_1_upper_case_and_1_lower_case_character">At least 1 upper case and 1 lower case character</string>
+    <string name="contains_at_least_1_digit">Contains at least 1 digit</string>
+    <string name="contain_1_lower_case">Contain 1 lower case</string>
+    <string name="contain_one_lower">Contain 1 lower case</string>
+    <string name="billing_fragment_dilog_text">You have login first to book ticket</string>
+    <string name="cancel_ticket">Cancel Ticket</string>
+    <string name="payment_details">Payment Details</string>
+    <string name="user_profile_picture_update_button">User profile picture update button</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="stops">Stops</string>
+    <string name="flight_no">Flight No</string>
+    <string name="e_45b0">E 45B0</string>
+    <string name="departure">Departure</string>
+    <string name="arrival">Arrival</string>
+    <string name="payment_mode">Payment Mode</string>
+    <string name="online">Online</string>
+    <string name="payment_status">Payment Status</string>
+    <string name="payment_date">Payment Date</string>
+    <string name="do_text">Do</string>
+    <string name="guest_text">Hello, guest</string>
+    <string name="default_image_uri">"https://media.gettyimages.com/id/170464921/photo/beautiful-sunrise-at-misty-morning-mountains.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=u7ESA3aIYQ2w0AQ09rrLOPLTLff_ZkEq4d_yvejVkEU="</string>
+    <string name="contain_1_upper">Contain 1 upper</string>
+    <string name="no_flight_available">No flight available</string>
+
+    <string-array name="india">
+        <item>https://images.pexels.com/photos/1007426/pexels-photo-1007426.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1</item>
+        <item>https://images.pexels.com/photos/3492589/pexels-photo-3492589.jpeg</item>
+        <item>https://images.pexels.com/photos/2775509/pexels-photo-2775509.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600</item>
+        <item>https://images.pexels.com/photos/2792601/pexels-photo-2792601.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600</item>
+        <item>https://images.pexels.com/photos/12931430/pexels-photo-12931430.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600</item>
+        <item>https://images.pexels.com/photos/812461/pexels-photo-812461.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600</item>
+        <item>https://images.pexels.com/photos/2775509/pexels-photo-2775509.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600</item>
+        <item>https://images.pexels.com/photos/2792601/pexels-photo-2792601.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600</item>
+        <item>https://images.pexels.com/photos/12931430/pexels-photo-12931430.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600</item>
+        <item>https://images.pexels.com/photos/1007426/pexels-photo-1007426.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1</item>
+    </string-array>
+</resources>

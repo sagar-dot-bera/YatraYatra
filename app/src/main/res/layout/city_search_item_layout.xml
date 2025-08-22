@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="5dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="15dp"
+        app:cardCornerRadius="5dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="2dp"
+        android:id="@+id/airport_code_card_view">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="DEL"
+            android:layout_gravity="center"
+            android:id="@+id/airport_code_text_view"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/airport_code_card_view"
+        android:id="@+id/city_name_text_view"
+        tools:text="New Delhi,Delhi,India"
+        android:layout_marginStart="10dp"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"
+        android:textColor="?android:attr/textColorPrimary"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/airport_code_card_view"
+        android:id="@+id/airport_name_text_view"
+        tools:text="Indira Gandhi Inti Airport"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="6dp"
+        android:textSize="12sp"
+        app:layout_constraintTop_toBottomOf="@id/city_name_text_view"
+        />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

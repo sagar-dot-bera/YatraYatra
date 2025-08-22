@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/explore_nav_graph"
+    app:startDestination="@id/exploreFragement">
+    <fragment
+        android:id="@+id/exploreFragement"
+        android:name="com.example.yatrayatra.ExploreFragement"
+        android:label="fragment_explore_fragement"
+        tools:layout="@layout/fragment_explore_fragement" >
+        <action
+            android:id="@+id/action_exploreFragement_to_placeDescriptionFragment"
+            app:destination="@id/placeDescriptionFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/placeDescriptionFragment"
+        android:name="com.example.yatrayatra.PlaceDescriptionFragment"
+        android:label="fragment_place_description"
+        tools:layout="@layout/fragment_place_description" />
+</navigation>

@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="viewModel"
+            type="com.example.yatrayatra.ExploreFragementViewModel" />
+    </data>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".ExploreFragement">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fitsSystemWindows="true">
+
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/explore_back_image_view"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:background="@color/md_theme_primary"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/explore_profile_picture_image_view"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="5dp"
+                android:scaleType="centerCrop"
+                android:visibility="invisible"
+                app:layout_constraintEnd_toEndOf="@id/explore_back_image_view"
+                app:layout_constraintTop_toTopOf="@id/explore_back_image_view"
+                app:shapeAppearance="@style/roundAvatar"
+                tools:src="@mipmap/ic_launcher" />
+
+
+            <com.facebook.shimmer.ShimmerFrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="20dp"
+                android:id="@+id/avatar_Shimmer"
+                android:layout_marginBottom="5dp"
+                app:layout_constraintEnd_toEndOf="@id/explore_back_image_view"
+                app:layout_constraintTop_toTopOf="@id/explore_back_image_view">
+
+                <include layout="@layout/avatar_shimmer"/>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/user_name_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="10dp"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/explore_profile_picture_image_view"
+                app:layout_constraintTop_toTopOf="@id/explore_back_image_view" />
+
+            <TextView
+                android:id="@+id/explore_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Explore"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:textSize="35sp"
+                app:layout_constraintStart_toStartOf="@id/explore_back_image_view"
+                app:layout_constraintTop_toBottomOf="@id/explore_profile_picture_image_view" />
+
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/hotel_offer_search_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="25dp"
+                android:letterSpacing=".03"
+                android:text="@string/india_sub_text"
+                android:textAlignment="viewStart"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:textColor="?android:textColorPrimary"
+                android:textSize="24sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/explore_back_image_view" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/hotel_offer_second_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="5dp"
+                android:letterSpacing=".03"
+                android:text="@string/india_desc"
+                android:textAppearance="?attr/textAppearanceSubtitle1"
+                android:textColor="?android:textColorPrimary"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/hotel_offer_search_text_view" />
+
+            <com.facebook.shimmer.ShimmerFrameLayout
+                android:id="@+id/india_shimmer_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/hotel_offer_second_text_view">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+                </LinearLayout>
+
+            </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/india_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginStart="10dp"
+                android:visibility="invisible"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/hotel_offer_second_text_view" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/amazing_adventures_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="15dp"
+                android:letterSpacing=".03"
+                android:text="@string/europe_sub_text"
+                android:textAlignment="viewStart"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:textColor="?android:textColorPrimary"
+                android:textSize="24sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/india_recycler_view" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/amazing_adventures_second_text_view_second_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="5dp"
+                android:letterSpacing=".03"
+                android:text="@string/europe_desc"
+                android:textAppearance="?attr/textAppearanceSubtitle1"
+                android:textColor="?android:textColorPrimary"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/amazing_adventures_text_view" />
+
+            <com.facebook.shimmer.ShimmerFrameLayout
+                android:id="@+id/europe_shimmer_layout"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/amazing_adventures_second_text_view_second_text_view">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+                </LinearLayout>
+
+            </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/europe_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:visibility="invisible"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/amazing_adventures_second_text_view_second_text_view" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/Culinary_holiday_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="15dp"
+                android:letterSpacing=".03"
+                android:text="@string/arabia_sub_text"
+                android:textAlignment="viewStart"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:textColor="?android:textColorPrimary"
+                android:textSize="24sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/europe_recycler_view" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/check_out_top_spots_to_eat_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="5dp"
+                android:letterSpacing=".03"
+                android:text="@string/arabia_desc"
+                android:textAppearance="?attr/textAppearanceSubtitle1"
+                android:textColor="?android:textColorPrimary"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/Culinary_holiday_text_view" />
+
+            <com.facebook.shimmer.ShimmerFrameLayout
+                android:id="@+id/arabia_shimmer_layout"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/check_out_top_spots_to_eat_text_view">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+                </LinearLayout>
+
+
+            </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/arabia_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:visibility="invisible"
+                app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/check_out_top_spots_to_eat_text_view" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/trip_arabia_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="15dp"
+                android:letterSpacing=".03"
+                android:text="@string/latin_desc"
+                android:textAlignment="viewStart"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:textColor="?android:textColorPrimary"
+                android:textSize="24sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/arabia_recycler_view" />
+
+
+            <com.facebook.shimmer.ShimmerFrameLayout
+                android:id="@+id/latin_shimmer_layout"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/trip_arabia_text_view">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+
+                    <include layout="@layout/explore_shimmer_layout_item"/>
+                </LinearLayout>
+
+            </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/latin_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="60dp"
+                android:orientation="horizontal"
+                android:visibility="invisible"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/trip_arabia_text_view"
+                app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+</layout>

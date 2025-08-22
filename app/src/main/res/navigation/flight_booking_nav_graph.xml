@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/flight_booking_nav_graph"
+    app:startDestination="@id/bookFlightFragment">
+
+    <fragment
+        android:id="@+id/bookFlightFragment"
+        android:name="com.example.yatrayatra.BookFlightFragment"
+        android:label="fragment_book_flight"
+        tools:layout="@layout/fragment_book_flight" >
+        <action
+            android:id="@+id/action_bookFlightFragment_to_travellersAndClassFragment"
+            app:destination="@id/travellersAndClassFragment"
+            app:enterAnim="@anim/slide_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out"/>
+        <action
+            android:id="@+id/action_bookFlightFragment_to_flightOriginAndDestinationFragment"
+            app:destination="@id/flightOriginAndDestinationFragment"
+            app:enterAnim="@anim/slide_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out" />
+        <action
+            android:id="@+id/action_bookFlightFragment_to_flightListfragment"
+            app:destination="@id/flightListfragment"
+            app:enterAnim="@anim/slide_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out" />
+    </fragment>
+    <fragment
+        android:id="@+id/travellersAndClassFragment"
+        android:name="com.example.yatrayatra.TravellersAndClassFragment"
+        android:label="fragment_travellers_and_class"
+        tools:layout="@layout/fragment_travellers_and_class" >
+        <action
+            android:id="@+id/action_travellersAndClassFragment_to_bookFlightFragment"
+            app:destination="@id/bookFlightFragment"
+            app:enterAnim="@anim/slide_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out"/>
+    </fragment>
+    <fragment
+        android:id="@+id/flightOriginAndDestinationFragment"
+        android:name="com.example.yatrayatra.FlightOriginAndDestinationFragment"
+        android:label="FlightOriginAndDestinationFragment" />
+    <fragment
+        android:id="@+id/flightListfragment"
+        android:name="com.example.yatrayatra.FlightListfragment"
+        android:label="FlightListfragment" >
+        <action
+            android:id="@+id/action_flightListfragment_to_flightReviewFragment"
+            app:destination="@id/flightReviewFragment"
+            app:enterAnim="@anim/slide_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out" />
+    </fragment>
+    <fragment
+        android:id="@+id/flightReviewFragment"
+        android:name="com.example.yatrayatra.FlightReviewFragment"
+        android:label="fragment_flight_review"
+        tools:layout="@layout/fragment_flight_review" >
+        <action
+            android:id="@+id/action_flightReviewFragment_to_billingFragment"
+            app:destination="@id/billingFragment"
+            app:popUpTo="@id/flightReviewFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/billingFragment"
+        android:name="com.example.yatrayatra.BillingFragment"
+        android:label="BillingFragment" />
+</navigation>

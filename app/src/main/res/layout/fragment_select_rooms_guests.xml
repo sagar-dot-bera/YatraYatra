@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".SelectRoomsGuestsFragment">
+
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/select_rooms_guest_tool_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:title="Select Rooms and Guests"
+            app:titleCentered="true" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/rooms_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:drawableStart="@drawable/ic_room"
+            android:text="@string/rooms"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/select_rooms_guest_tool_bar" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/minimum_rooms"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="25dp"
+            android:text="@string/minimum_1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rooms_text_view" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/add_room_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:drawableLeft="@drawable/ic_remove"
+            android:drawableRight="@drawable/ic_add"
+            android:text="@string/_1"
+            android:paddingHorizontal="10dp"
+            android:drawablePadding="10dp"
+            android:layout_marginEnd="20dp"
+            app:strokeColor="?android:attr/textColorPrimary"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/select_rooms_guest_tool_bar"
+            tools:ignore="RtlHardcoded" />
+
+        <com.google.android.material.divider.MaterialDivider
+            android:id="@+id/rooms_divider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/minimum_rooms" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/adult_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:drawableStart="@drawable/ic_group"
+            android:text="@string/rooms"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rooms_divider" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/adult_age_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="25dp"
+            android:text="@string/_12_years_or_older"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/adult_text_view" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/add_adult_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:drawableLeft="@drawable/ic_remove"
+            android:drawableRight="@drawable/ic_add"
+            android:text="@string/_1"
+            android:paddingHorizontal="10dp"
+            android:drawablePadding="10dp"
+            android:layout_marginEnd="20dp"
+            app:strokeColor="?android:attr/textColorPrimary"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rooms_divider"
+            tools:ignore="RtlHardcoded" />
+
+        <com.google.android.material.divider.MaterialDivider
+            android:id="@+id/adult_divider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/adult_age_text_view" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/children_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:drawableStart="@drawable/ic_child"
+            android:text="@string/children"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/adult_divider" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/child_age_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="25dp"
+            android:text="@string/_0_12_yrs"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/children_text_view" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/add_child_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:drawableLeft="@drawable/ic_remove"
+            android:drawableRight="@drawable/ic_add"
+            android:text="@string/_1"
+            android:paddingHorizontal="10dp"
+            android:drawablePadding="10dp"
+            android:layout_marginEnd="20dp"
+            app:strokeColor="?android:attr/textColorPrimary"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/adult_divider"
+            tools:ignore="RtlHardcoded" />
+
+        <com.google.android.material.divider.MaterialDivider
+            android:id="@+id/child_divider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/minimum_rooms" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:id="@+id/selected_room_and_person_total_text_view"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="2 Rooms : 1 Person"
+            android:textSize="18sp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginStart="20dp"
+            android:layout_marginBottom="50dp" />
+
+
+        <com.google.android.material.button.MaterialButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginEnd="20dp"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/md_theme_secondary"
+            android:layout_marginBottom="40dp"
+            android:id="@+id/continue_button"
+            android:text="@string/text_continue" />
+
+        <com.google.android.material.divider.MaterialDivider
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toTopOf="@id/selected_room_and_person_total_text_view"
+            android:layout_marginBottom="40dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

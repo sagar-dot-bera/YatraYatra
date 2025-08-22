@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+         <variable
+             name="viewModel"
+             type="com.example.yatrayatra.BillingViewModel" />
+
+        <variable
+            name="flightReviewViewModel"
+            type="com.example.yatrayatra.FlightReviewViewModel" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".BillingFragment">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_begin="20dp" />
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent"
+            android:id="@+id/app_bar_layout"
+            app:layout_constraintStart_toStartOf="parent">
+            <com.google.android.material.appbar.MaterialToolbar
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:title="Billing Section"
+                app:navigationIcon="@drawable/ic_arrow_back"
+                android:id="@+id/billing_app_bar"/>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/sing_up_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.03"
+            android:text="@string/contact_details"
+            android:textAppearance="?attr/textAppearanceBody2"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="20sp"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            app:layout_constraintTop_toBottomOf="@id/app_bar_layout" />
+
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/billing_email_address_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/text_input_layout_color"
+            app:boxStrokeWidth="1dp"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            app:layout_constraintTop_toBottomOf="@id/sing_up_text">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/billing_email_address_input_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/enter_email_address"
+                android:text="@={viewModel._emailAddress}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/billing_phone_number_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/text_input_layout_color"
+            app:boxStrokeWidth="1dp"
+            app:prefixText="+91"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            app:layout_constraintTop_toBottomOf="@id/billing_email_address_input_edit_text_layout">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/billing_phone_number_address_input_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/phone_number"
+                android:text="@={viewModel._phoneNumber}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <com.google.android.material.divider.MaterialDivider
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:id="@+id/first_divider"
+            app:layout_constraintTop_toBottomOf="@id/billing_phone_number_input_edit_text_layout"
+            android:layout_marginTop="20dp" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/billing_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.03"
+            android:text="@string/billing_address"
+            android:textAppearance="?attr/textAppearanceBody2"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="20sp"
+            app:layout_goneMarginTop="20dp"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            app:layout_constraintTop_toBottomOf="@id/first_divider" />
+
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/pincode_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/text_input_layout_color"
+            app:boxStrokeWidth="1dp"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            app:layout_constraintTop_toBottomOf="@id/billing_text">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/pincode_input_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/pincode"
+                android:text="@={viewModel._billingPincode}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/billing_address_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/text_input_layout_color"
+            app:boxStrokeWidth="1dp"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            app:layout_constraintTop_toBottomOf="@id/pincode_input_edit_text_layout">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/billing_address_input_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/address"
+                android:text="@={viewModel._billingAddress}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/billing_city_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/text_input_layout_color"
+            app:boxStrokeWidth="1dp"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            app:layout_constraintTop_toBottomOf="@id/billing_address_input_edit_text_layout">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/billing_city_input_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="City"
+                android:text="@={viewModel._billingCity}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/state_address_input_edit_text_layout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
+            app:boxStrokeColor="@color/text_input_layout_color"
+            app:boxStrokeWidth="1dp"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            app:layout_constraintTop_toBottomOf="@id/billing_city_input_edit_text_layout">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/state_address_input_text_input_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="State"
+                android:text="@={viewModel._billingState}"
+                app:hintTextColor="?android:attr/textColorPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.divider.MaterialDivider
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:id="@+id/second_divider"
+            app:layout_constraintTop_toBottomOf="@id/state_address_input_edit_text_layout"
+            android:layout_marginTop="20dp" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/second_divider"
+            app:layout_constraintStart_toStartOf="@id/guideline3"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="2dp"
+            android:textSize="16sp"
+            android:text="@string/total_amount_to_be_paid" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/second_divider"
+            android:layout_marginTop="20dp"
+            android:textSize="16sp"
+
+            android:text="@{flightReviewViewModel.flightDetails.price.grandTotal}"
+            android:id="@+id/grande_total_text_view"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="20dp" />
+
+        <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="@string/done"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:id="@+id/done_button"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/grande_total_text_view"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="20dp"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>
